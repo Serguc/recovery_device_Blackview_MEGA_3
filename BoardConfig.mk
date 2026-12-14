@@ -20,15 +20,15 @@
 DEVICE_PATH := device/Blackview/MEGA_3
 
 # For building with minimal manifest
-BUILD_BROKEN_ELF_PREBUILT_PRODUCT_COPY_FILES := true
+#BUILD_BROKEN_ELF_PREBUILT_PRODUCT_COPY_FILES := true
 
 # Отключаем строгую проверку systemserverclasspath и bootclasspath для минимального манифеста
-BUILD_BROKEN_INCORRECT_PARTITION_IMAGES := true
+#BUILD_BROKEN_INCORRECT_PARTITION_IMAGES := true
 
 # Build Hack
 BUILD_BROKEN_DUP_RULES := true
 SKIP_ABI_CHECKS := true
-SELINUX_IGNORE_NEVERALLOWS := true
+#SELINUX_IGNORE_NEVERALLOWS := true
 
 # Architecture
 TARGET_ARCH := arm64
