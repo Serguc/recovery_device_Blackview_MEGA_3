@@ -160,7 +160,7 @@ BOARD_USES_RECOVERY_AS_BOOT := false
 TW_LOAD_VENDOR_BOOT_MODULES := true
 TW_LOAD_PREBUILT_MODULES := true
 TW_LOAD_VENDOR_MODULES_EXCLUDE_GKI := true
-#TW_LOAD_VENDOR_MODULES := "panel-honor-wqxganl-dsi-vdo-90hz-cphy.ko hxchipset_hx83122.ko mtk_tpd.ko"
+TW_LOAD_VENDOR_MODULES := "mtk_disp_notify.ko hxchipset_hx83122.ko"
 
 # Crypto
 TW_INCLUDE_CRYPTO := false
