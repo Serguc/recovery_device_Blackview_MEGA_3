@@ -26,16 +26,10 @@ AB_OTA_UPDATER := true
 ENABLE_VIRTUAL_AB := true
 #TARGET_ENFORCE_AB_OTA_PARTITION_LIST := true
 
-# HAL для работы со слотами A/B
-PRODUCT_PACKAGES += \
-    android.hardware.boot-service.recovery
-
 # Health Hal
-#PRODUCT_PACKAGES += \
+PRODUCT_PACKAGES += \
      android.hardware.health@2.1-impl \
      android.hardware.health@2.1-service
-PRODUCT_PACKAGES += \
-    android.hardware.health-service.twrp
 
 # Fastbootd
 PRODUCT_PACKAGES += \
